@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Aldermere</title><meta name="description" content="Aldermere park residences: two towers above the lake. Pick a floor and walk through it, live in the browser."><meta name="theme-color" content="#14100e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141b2a'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='M8 23V13a3.5 3.5 0 0 1 7 0v10M17 23V9a3.5 3.5 0 0 1 7 0v14'/%3E%3C/g%3E%3Cpath d='M5 26h22' stroke='%23c99a56' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body data-mode="intro">
+<canvas id="gl" aria-label="Live 3D view of the towers"></canvas><canvas id="ghost" aria-hidden="true"></canvas><div id="shade" aria-hidden="true"></div>
+<header><nav aria-label="Main">
+  <button data-go="catalogue">Catalogue</button><button data-go="towers">Residences</button>
+  <button class="logo" data-go="home" aria-label="Aldermere, back to the towers"><svg viewBox="0 0 64 34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 29V14.500a5.500 5.500 0 0 1 11 0V29M33.500 29V8a5.500 5.500 0 0 1 11 0v21"/><path d="M20 19h11M20 24h11M33.500 13h11M33.500 18.500h11M33.500 24h11" stroke-width="1.300"/></g><path d="M6 30.500c5-2.400 9 1.600 14 0s9-1.600 13 0 8 1.600 12.500 0 8-1.600 12.500 0" fill="none" stroke="#b98545" stroke-width="1.800"/></svg><b>Aldermere</b></button>
+  <button data-go="penthouse">Penthouse</button><button data-go="arrival">Arrival</button><button class="book" data-book>Book a viewing</button>
+</nav></header>
+<button id="pick" class="hud t-tower t-floor" aria-expanded="false" aria-controls="list"><span>Choose a floor</span><b>All</b></button>
+<section id="list" class="t-tower t-floor" aria-label="Floors"><div class="rows"></div><footer><span><em></em>Open</span><span class="held"><em></em>Viewing requested</span></footer></section>
+<aside id="card" aria-live="polite"></aside>
+<div class="t-floor" id="fwrap"><section id="floor"></section><button id="fback" class="round" aria-label="Back to the towers">←</button></div>
+<div id="spots"></div>
+<div id="comp" class="t-room"><b>0°</b><span></span></div><button id="out" class="round t-room" aria-label="Leave the room">×</button><button id="left" class="round t-room" aria-label="Look left">‹</button><button id="right" class="round t-room" aria-label="Look right">›</button>
+<div id="rtitle" class="title t-room"></div><div id="chips" class="t-room"></div><div id="fins" class="t-room" role="group" aria-label="Finish"></div><button id="rbook" class="pill t-room" data-book>Book a viewing <span>→</span></button>
+<div id="arr" class="t-arrival"><div class="title in"><p class="cap">Arrival</p><h1><button id="aback" class="round" aria-label="Back to the towers">←</button><span>Arrival at Aldermere</span></h1></div><div id="acards"></div></div>
+<div id="time" class="t-tower t-floor t-arrival"><button id="play" aria-label="Play the day"><svg viewBox="0 0 12 12"><path class="a" d="M3 1.500v9l7-4.500z"/><path class="b" d="M3 1.500h2v9H3zM7 1.500h2v9H7z"/></svg></button><div class="tr"><output>4:00 PM</output><input type="range" min="5" max="24" step="0.050" value="16" aria-label="Time of day"></div><button id="now" title="Follow this computer's clock">Now</button></div>
+<p id="hint" class="t-tower">Hover a floor. Click to step inside.</p>
+<main id="sheet" tabindex="-1" hidden></main><div id="tray" role="status"></div>
+<dialog id="book" aria-labelledby="bh"><div class="pic"><div id="bpic"></div><div class="cp"><p class="cap">Aldermere park residences</p><h3 id="bname"></h3><p id="bmeta"></p></div></div>
+  <div class="fm"><button id="bclose" class="round" aria-label="Close">×</button><form novalidate><p class="cap">Private viewing</p><h2 id="bh">Come and see it<br><i>in the light you like.</i></h2>
+    <label>Full name<input name="name" required autocomplete="name" maxlength="80"></label><label>Email<input name="email" type="email" required autocomplete="email" maxlength="120"></label><label>Phone, optional<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label><label>Preferred date<input name="date" type="date" required></label><label class="w">Residence<select name="res"></select></label>
+    <fieldset id="slots" class="w"><legend>Time of day</legend></fieldset><p id="berr" class="w" role="alert"></p><button class="pill send w">Request my viewing <span>→</span></button><p id="bfine" class="fine w"></p></form>
+    <div class="ok"><p class="cap">Request saved</p><h2>Thank you.</h2><p id="sentline"></p><p id="sentnote" class="fine"></p><a id="sentmail" class="pill" hidden>Send by email too</a><button id="again" class="pill" type="button">Book another</button></div></div></dialog>
+<div id="load"><svg viewBox="0 0 64 34" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.600"><path d="M20 29V14.500a5.500 5.500 0 0 1 11 0V29M33.500 29V8a5.500 5.500 0 0 1 11 0v21"/></g><path d="M6 30.500c5-2.400 9 1.600 14 0s9-1.600 13 0 8 1.600 12.500 0 8-1.600 12.500 0" fill="none" stroke="#c99a56" stroke-width="1.400"/></svg><b>Aldermere</b><i><u id="bar"></u></i><p></p></div>
+<script type="module" src="/src/boot.js"></script>
+</body></html>

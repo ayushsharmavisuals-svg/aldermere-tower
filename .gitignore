@@ -1,0 +1,12 @@
+node_modules/
+/site/
+# visitors' requests hold names and email addresses: never commit them
+enquiries.json
+# side-by-sides that contain frames of someone else's video
+/comparison/
+# large working files, rebuilt by source/blender/*.py
+*.blend
+*.blend1
+__pycache__/
+.DS_Store
+Thumbs.db

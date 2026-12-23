@@ -1,0 +1,49 @@
+{
+ "brand": {
+  "name": "Aldermere",
+  "line": "Park residences"
+ },
+ "enquiries": {
+  "endpoint": "",
+  "email": ""
+ },
+ "homes": [
+  {"id": "PH 20", "name": "The Crown", "tower": "B", "level": 20, "plan": "penthouse", "area": 371, "terrace": 118, "bedrooms": 1, "status": "open", "price": null},
+  {"id": "PH 19", "name": "The Heron", "tower": "B", "level": 19, "plan": "penthouse", "area": 371, "terrace": 118, "bedrooms": 1, "status": "open", "price": null},
+  {"id": "18B", "name": "The Skylark", "tower": "B", "level": 18, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "17B", "name": "The Beacon", "tower": "B", "level": 17, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "16B", "name": "The Harrier", "tower": "B", "level": 16, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "15B", "name": "The Swift", "tower": "B", "level": 15, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "14B", "name": "The Cedar", "tower": "B", "level": 14, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "13B", "name": "The Belfry", "tower": "B", "level": 13, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "12B", "name": "The Larkspur", "tower": "B", "level": 12, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "11B", "name": "The Weir", "tower": "B", "level": 11, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "10B", "name": "The Juniper", "tower": "B", "level": 10, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "9B", "name": "The Rookery", "tower": "B", "level": 9, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "8B", "name": "The Fairway", "tower": "B", "level": 8, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "7B", "name": "The Coppice", "tower": "B", "level": 7, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "6B", "name": "The Linden", "tower": "B", "level": 6, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "5B", "name": "The Bridle", "tower": "B", "level": 5, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "4B", "name": "The Meadow", "tower": "B", "level": 4, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "3B", "name": "The Hawthorn", "tower": "B", "level": 3, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "2B", "name": "The Orchard", "tower": "B", "level": 2, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "1B", "name": "The Reedbed", "tower": "B", "level": 1, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "17A", "name": "The Lantern", "tower": "A", "level": 17, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "16A", "name": "The Pavilion", "tower": "A", "level": 16, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "15A", "name": "The Magpie", "tower": "A", "level": 15, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "14A", "name": "The Sundial", "tower": "A", "level": 14, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "13A", "name": "The Quarry", "tower": "A", "level": 13, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "12A", "name": "The Bluebell", "tower": "A", "level": 12, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "11A", "name": "The Kestrel", "tower": "A", "level": 11, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "10A", "name": "The Damson", "tower": "A", "level": 10, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "9A", "name": "The Plover", "tower": "A", "level": 9, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "8A", "name": "The Sorrel", "tower": "A", "level": 8, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "7A", "name": "The Teasel", "tower": "A", "level": 7, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "6A", "name": "The Rowan", "tower": "A", "level": 6, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "5A", "name": "The Millrace", "tower": "A", "level": 5, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "4A", "name": "The Osier", "tower": "A", "level": 4, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "3A", "name": "The Primrose", "tower": "A", "level": 3, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "2A", "name": "The Bracken", "tower": "A", "level": 2, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null},
+  {"id": "1A", "name": "The Moorhen", "tower": "A", "level": 1, "plan": "residence", "area": 371, "terrace": 118, "bedrooms": 2, "status": "open", "price": null}
+ ]
+}
