@@ -2,6 +2,8 @@
 
 A property catalogue you can walk through. Browse 37 homes in two towers, compare them, then step inside any of them in live 3D. It runs in the browser from static files, so GitHub Pages can host it for free.
 
+**[Open the live site](https://ayushsharmavisuals-svg.github.io/aldermere-tower/)**
+
 ![The towers in late afternoon light](docs/towers.jpg)
 
 | | |
